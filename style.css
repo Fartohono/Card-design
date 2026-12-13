@@ -1,0 +1,134 @@
+.container {
+  outline: 1px solid red;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card-pic {
+  width: 203.2px;
+  height: 221.1px;
+  padding-bottom: 62.5px;
+  padding-left: 83px;
+}
+.card-list {
+  display: grid;
+  grid-template-columns: (1, fr);
+}
+.card-eclipse {
+  width: 18.8px;
+  height: 18.8px;
+  fill: #d9d9d9;
+  border-radius: 2222px;
+}
+.card-logo {
+  width: 24.6px;
+  height: 30.1px;
+  padding-top: 23.5px;
+  padding-left: 20px;
+}
+.card-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding-bottom: 20px;
+}
+.product-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.dot {
+  width: 26.3px;
+  height: 10.3px;
+  border-radius: 11.29px;
+  background: #d9d9d9;
+  transform: scaleY(-1);
+  transition: 0.2s;
+}
+.dot:hover {
+  width: 35.8px;
+  height: 13.2px;
+  background: #0e36ff;
+}
+.product-card {
+  width: 366.9px;
+  height: 705.6px;
+  border-radius: 45.161px;
+  background: #fff;
+  box-shadow: 0 0 38.49px 6.158px rgba(0, 0, 0, 0.25);
+}
+.card-header {
+  display: flex;
+  align-items: center;
+  padding-top: 47px;
+}
+.card-content {
+  width: 366.9px;
+  height: 335.2px;
+  border-radius: 37.634px;
+  background: #2e2f34;
+}
+.card-title {
+  color: #fff;
+  font-family: Montserrat;
+  font-size: 31.989px;
+  font-weight: 700;
+  padding-left: 35.75px;
+  padding-right: 75.85px;
+}
+.card-favorite {
+  fill: #616161;
+  background: #2e2f34;
+}
+
+.card-subtitle {
+  width: 252px;
+  height: 16px;
+  color: #fff;
+  font-family: Montserrat;
+  font-size: 13.172px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  padding-left: 35.75px;
+}
+.card-description {
+  width: 286px;
+  height: 64px;
+  color: #fff;
+  font-family: Montserrat;
+  font-size: 13.172px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  padding-top: 48px;
+  padding-bottom: 50px;
+  padding-left: 35.75px;
+}
+.card-price {
+  width: 36.7px;
+  height: 16.9px;
+  color: #fff;
+  font-family: Montserrat;
+  font-size: 13.172px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  padding-left: 29.75px;
+  padding-right: 167.45px;
+}
+.card-button {
+  width: 94.1px;
+  height: 29.2px;
+  border-radius: 37.634px;
+  background: #006ccf;
+  color: #fff;
+  font-family: Montserrat;
+  font-size: 13.172px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
