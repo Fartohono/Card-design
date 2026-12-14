@@ -3,55 +3,66 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+
+    <title>Airpods Pro</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./reset.css" />
+    <link rel="stylesheet" href="./style.css" />
   </head>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./reset.css" />
-  <link rel="stylesheet" href="./style.css" />
+
   <body>
     <section class="product">
       <div class="container">
         <div class="product-card">
           <div class="card-image">
-            <img class="card-logo" src="./images/logo.svg" alt="" />
-            
+            <img class="card-logo" src="./images/logo.svg" alt="Apple logo" />
+            <div class="card-menu">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
             <img
               class="card-pic"
               src="./images/airpods.png"
               alt="AirPods Pro"
             />
 
-            
             <div class="card-dots">
-          <span class="dot"></span>
-          <span class="dot"></span>
-          <span class="dot"></span>
+              <span class="dot dot--active"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
           </div>
-          <!-- Нижня інформаційна частина -->
+
           <div class="card-content">
-            <!-- Назва та кнопка обраного -->
             <div class="card-header">
               <h2 class="card-title">Airpods Pro</h2>
+
               <button class="card-favorite">
-                <img src="./images/heart.svg" alt="" />
+                <img src="./images/heart.svg" alt="Favorite" />
               </button>
             </div>
 
-            
             <p class="card-subtitle">Wireless Noise Cancelling Earphones</p>
 
-            
             <p class="card-description">
               Airpods Pro have been designed to deliver active noise
               cancellation for immersive sounds. Transparency mode so you can
               hear your surroundings.
             </p>
 
-            
             <div class="card-footer">
-              <span class="card-price">$ 250</span>
+              <span class="card-price"> $ 250 </span>
+
               <button class="card-button">Add to cart</button>
             </div>
           </div>
